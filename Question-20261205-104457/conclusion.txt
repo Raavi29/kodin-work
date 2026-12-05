@@ -1,0 +1,1 @@
+​Successfully demonstrated multithreading in Java with two concurrent threads counting from 1 to 10 with a 1-second sleep interval, and analyzed how concurrent execution completes in roughly half the time of sequential execution.
