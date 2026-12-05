@@ -1,0 +1,13 @@
+Step 1: Start
+​Step 2: Define a counter task (Runnable or Thread subclass)
+​Step 2.1: Validate that the upper bound is at least 1 so invalid or empty ranges do not execute improperly
+​Step 2.2: Use a for loop from 1 to 10 to print the current thread name and count value
+​Step 2.3: Pause execution for 1000 milliseconds (1 second) per iteration using Thread.sleep(1000) inside a try-catch block to handle InterruptedException
+​Step 3: Execute two threads concurrently in main
+​Step 3.1: Record the start timestamp using System.currentTimeMillis()
+​Step 3.2: Instantiate and start two threads (Thread-1 and Thread-2) running the 1 to 10 counting task
+​Step 3.3: Call join() on both threads so the main thread waits until both complete before computing elapsed time
+​Step 4: Analyze execution time
+​Step 4.1: Record the end timestamp and calculate total elapsed time
+​Step 4.2: Display the total execution time and explain that concurrent execution across two threads sleeping ~1 second per step over 10 steps takes roughly ~10 seconds rather than ~20 seconds sequentially
+​Step 5: Stop
