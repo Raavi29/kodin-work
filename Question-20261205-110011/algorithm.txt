@@ -1,0 +1,14 @@
+Step 1: Start
+​Step 2: Define Race class extending Thread
+​Step 2.1: Declare a static integer count = 0, an iterations count (100000), and a useSynchronization boolean flag
+​Step 2.2: Validate iterations > 0 inside run() before starting the loop​
+Step 2.3: Use a for loop from 0 to iterations - 1 to increment count directly when useSynchronization is false, or inside a synchronized (Race.class) block when useSynchronization is true
+​Step 3: Run Part A (Without Synchronization)
+​Step 3.1: Reset count = 0 with useSynchronization = false
+​Step 3.2: Create and start two Race threads (t1 and t2), wait with join(), and print expected (200000) vs. actual count
+​Step 4: Run Part B (With Synchronization)
+​Step 4.1: Reset count = 0 with useSynchronization = true
+​Step 4.2: Create and start two Race threads (t1 and t2), wait with join(), and print expected (200000) vs. actual count
+​Step 5: Compare multiple runs
+​Step 5.1: Execute both Part A and Part B over multiple runs to compare how unsynchronized runs can lose updates (< 200000) while synchronized runs consistently reach 200000
+​Step 6: Stop 
