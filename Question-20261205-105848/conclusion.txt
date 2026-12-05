@@ -1,0 +1,1 @@
+Successfully demonstrated concurrent access to a shared counter in Java using Race threads, showing that unsynchronized execution suffers from race conditions (often yielding less than 200,000 across runs), while synchronization guarantees atomic updates and consistently produces the exact expected count of 200,000.
