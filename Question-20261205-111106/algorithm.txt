@@ -1,0 +1,11 @@
+Step 1: Start
+​Step 2: Define a Serializable class
+​Step 2.1: Implement Serializable with a serialVersionUID and define fields, including a transient field to show non-serialized state
+​Step 2.2: Validate that the target file path is non-null and non-blank before performing file I/O
+​Step 3: Serialize the object
+​Step 3.1: Create an ObjectOutputStream over a FileOutputStream inside a try-with-resources block​
+Step 3.2: Write the object to the file using writeObject() and close resources automatically
+​Step 4: Deserialize the object​
+Step 4.1: Check that the file exists and has size greater than 0 bytes before reading​
+Step 4.2: Create an ObjectInputStream over a FileInputStream inside try-with-resources, call readObject(), cast back to the object type, and print the deserialized state
+​Step 5: Stop
