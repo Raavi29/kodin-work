@@ -1,0 +1,1 @@
+Successfully demonstrated a race condition on an unsynchronized shared transaction counter in Java when two threads concurrently increment count 10,000 times each, resulting in a final count that may be less than the expected 20,000.
