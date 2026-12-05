@@ -1,0 +1,11 @@
+Step 1: Start
+​Step 2: Initialize shared counter and parameters
+​Step 2.1: Declare a shared integer variable count initialized to 0 without synchronized or any synchronization mechanism
+​Step 2.2: Set incrementsPerThread to 10000 and verify it is positive before executing loops
+​Step 3: Define thread tasks (Thread1 and Thread2)
+​Step 3.1: Use a for loop from 0 to incrementsPerThread - 1 (10,000 iterations) in each thread to perform non-atomic count++ increments on the shared variable
+​Step 4: Execute threads simultaneously and display results
+​Step 4.1: Start both Thread1 and Thread2 simultaneously using start()
+​Step 4.2: Wait for both threads to finish using join()
+​Step 4.3: Display the expected count (20000) and the actual final count to observe any race condition
+​Step 5: Stop 
