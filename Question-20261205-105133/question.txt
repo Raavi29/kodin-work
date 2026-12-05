@@ -1,0 +1,9 @@
+A company is developing a transaction monitoring system that maintains a shared transaction counter. Create two threads, Thread1 and Thread2, that update the same shared counter.
+
+Requirements:
+1. Initialize a shared variable count to 0.
+2. Create two threads, and make each thread increment count 10,000 times.
+3. Start both threads simultaneously.
+4. Display the final value of count after both threads complete execution.
+5. Do not use synchronized or any other synchronization mechanism.
+Expected Output: The expected count is 20000, but due to a race condition, the actual count may be less than 20000.
