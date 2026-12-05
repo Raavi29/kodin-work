@@ -1,0 +1,1 @@
+Successfully implemented object serialization and deserialization in Java using Serializable, ObjectOutputStream, and ObjectInputStream, while showing how transient fields are omitted during persistence and restored as default values upon reconstruction. 
