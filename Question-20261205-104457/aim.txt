@@ -1,0 +1,1 @@
+Demonstrate threads in java programming. create two threads that counts 1 to 10 with 1 sec sleep. Analyze execution time after the execution of two threads.
